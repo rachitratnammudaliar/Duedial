@@ -7,8 +7,7 @@
   <meta name="description" content="Duedial is a free, offline subscription tracker for Android and iPhone. It works out every next payment, reminds you before you&#x27;re charged, and shows what you spend each month. No internet, no account, no ads.">
   <meta name="author" content="Rachit Ratnam Mudaliar">
   <link rel="canonical" href="https://rachitratnammudaliar.github.io/Duedial/">
-  <meta name="theme-color" content="#edf1f7" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0a1220" media="(prefers-color-scheme: dark)">
+  
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Duedial">
   <meta property="og:title" content="Duedial: offline subscription tracker for Android and iPhone">
@@ -19,117 +18,7 @@
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230B5FA5'/%3E%3Ctext x='32' y='44' font-family='Arial' font-weight='700' font-size='34' text-anchor='middle' fill='white'%3ED%3C/text%3E%3C/svg%3E">
-  <link rel="preload" href="fonts/jetbrains-mono-500.woff" as="font" type="font/woff" crossorigin>
-  <style>@font-face{font-family:"Inter Display";src:url("/assets/fonts/inter-display-500.woff") format("woff");font-weight:500;font-display:swap}
-@font-face{font-family:"Inter Display";src:url("/assets/fonts/inter-display-600.woff") format("woff");font-weight:600;font-display:swap}
-@font-face{font-family:"JetBrains Mono";src:url("fonts/jetbrains-mono-500.woff") format("woff");font-weight:500;font-display:swap}
-:root{--accent:#0B5FA5;--accent-soft:#dbe8f5;--paper:#edf1f7;--surface:#fff;--ink:#0b1b33;--graphite:#4a5a72;--rule:#c4cfdf;--on-accent:#fff;--due:#ff5a36;--focus:#0B5FA5;--band-bg:#0b1b33;--band-fg:#eef3fb;--band-muted:#b4c2da;--band-link:#8fc0f5;--sans:"Inter Display",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;--mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;--max:72rem;--gutter:clamp(1rem,4vw,2.5rem);color-scheme:light}
-@media (prefers-color-scheme:dark){:root{--accent:#6FB3EE;--accent-soft:#14263f;--paper:#0a1220;--surface:#111c30;--ink:#eaf0fb;--graphite:#a3b2cc;--rule:#243551;--on-accent:#0a1220;--due:#ff7a5c;--focus:#6FB3EE;--band-bg:#111c30;--band-fg:#eaf0fb;--band-muted:#a3b2cc;--band-link:#8fc0f5;color-scheme:dark}}
-*,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--paper);color:var(--ink);font:500 1.0625rem/1.6 var(--sans);-webkit-font-smoothing:antialiased}
-img{max-width:100%;display:block}
-a{color:inherit}
-:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:.25rem}
-.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--gutter)}
-.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:var(--surface);color:var(--ink);padding:.5rem 1rem;z-index:9}
-header.top{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--rule)}
-.top .wrap{display:flex;align-items:center;gap:1rem;min-height:4rem}
-.brand{display:flex;align-items:center;gap:.6rem;text-decoration:none;font-weight:600;font-size:1.15rem}
-.icon{width:2.1rem;height:2.1rem;border-radius:.6rem;background:var(--accent);color:var(--on-accent);display:grid;place-items:center;font-weight:600}
-nav.links{margin-left:auto;display:flex;gap:1.25rem;font-size:.95rem}
-nav.links a{text-decoration:none;color:var(--graphite)}
-nav.links a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:.3em}
-@media (max-width:720px){nav.links{display:none}}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:3rem;padding:.75rem 1.4rem;font-weight:600;text-decoration:none;border:2px solid transparent;transition:transform .15s}
-.btn:hover{transform:translateY(-1px)}
-.btn-main{background:var(--accent);color:var(--on-accent)}
-.btn-line{border-color:var(--ink);background:transparent;color:var(--ink)}
-.btn-small{min-height:2.4rem;padding:.45rem 1rem;font-size:.92rem}
-.hero{padding:clamp(2.5rem,7vw,5rem) 0 3rem;overflow:hidden}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(2rem,5vw,4rem);align-items:center}
-@media (max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
-em{font-style:normal}
-.lead{font-size:1.15rem;color:var(--graphite);max-width:36rem;margin:0 0 1.75rem}
-.actions{display:flex;flex-wrap:wrap;gap:.75rem}
-.note{font-size:.9rem;color:var(--graphite);margin-top:1rem}
-.visual{position:relative;justify-self:center;width:min(440px,92vw)}
-.phone img{width:100%;height:auto;aspect-ratio:9/20;object-fit:cover;object-position:top}
-section{padding:clamp(3rem,7vw,5rem) 0;scroll-margin-top:4rem}
-.sub{color:var(--graphite);max-width:40rem;margin:0 0 2.25rem}
-.card h3{margin:0 0 .35rem}
-.card p{margin:0;color:var(--graphite);line-height:1.55}
-.shots{display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;padding:.5rem var(--gutter) 1.5rem;margin:0 calc(var(--gutter)*-1)}
-.shots figure{flex:0 0 auto;width:min(230px,62vw);margin:0;scroll-snap-align:start}
-.shots img{aspect-ratio:9/20;object-fit:cover;width:100%;height:auto;background:var(--surface)}
-.shots figcaption{font-size:.85rem;color:var(--graphite);margin-top:.6rem}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
-@media (max-width:760px){.two{grid-template-columns:1fr}}
-.steps{margin:.75rem 0 0;padding-left:1.2rem;color:var(--graphite)}.steps li{margin:.35rem 0}.steps b{color:var(--ink)}
-.priv{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.5rem 1rem}
-@media (max-width:900px){.priv{grid-template-columns:1fr 1fr}}@media (max-width:520px){.priv{grid-template-columns:1fr}}
-.priv h3{margin:0 0 .3rem;font-size:1.02rem}.priv p{margin:0;color:var(--graphite);font-size:.95rem}
-.maker{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(1.25rem,4vw,2.5rem);align-items:center}
-@media (max-width:640px){.maker{grid-template-columns:minmax(0,1fr)}}
-.maker img{width:clamp(120px,22vw,180px);height:auto;aspect-ratio:1;object-fit:cover}
-.maker p{margin:.5rem 0}
-.maker .actions{margin-top:1.25rem}
-.other{display:flex;align-items:center;gap:1rem;text-decoration:none;margin-top:1rem}
-.other .icon{width:2.6rem;height:2.6rem}
-.band{background:var(--band-bg);color:var(--band-fg)}
-.band .sub,.band .note,.band .maker p{color:var(--band-muted)}
-.band a:not(.btn){color:var(--band-link)}
-.band .steps,.band .steps b{color:inherit}
-.band .btn-line{border-color:var(--band-fg);color:var(--band-fg)}
-.band .btn-main{background:var(--band-fg);color:var(--band-bg)}
-footer{border-top:1px solid var(--rule);padding:2rem 0 3rem;color:var(--graphite);font-size:.9rem}
-footer .wrap{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;justify-content:space-between}
-footer a{color:var(--graphite)}
-@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
-.band .card{background:var(--surface);color:var(--ink)}
-.band .card a:not(.btn){color:var(--accent)}
-.band a.card{color:var(--ink)}
-.band .card .btn-main{background:var(--accent);color:var(--on-accent)}
-.band .card .btn-line{border-color:var(--ink);color:var(--ink)}
-.band .card .sub,.band .card p{color:var(--graphite)}
-
-html,body{overflow-x:clip}
-h1,h2,h3{text-wrap:balance;overflow-wrap:break-word;min-width:0}
-.btn:active,.card:active,nav.links a:active{transform:translateY(1px)}
-:root{--brand-duedial:#0B5FA5;--brand-kitch:#2E6B3A;--brand-target:#4F46E5;--on-brand:#ffffff;--on-kicker:#101a3a}
-.icon.b-duedial{background:var(--brand-duedial);color:var(--on-brand)}.icon.b-kitch{background:var(--brand-kitch);color:var(--on-brand)}.icon.b-target{background:var(--brand-target);color:var(--on-brand)}
-.osub{color:var(--graphite);font-size:.95rem}
-
-:root{color-scheme:light dark}
-a,button,.btn{touch-action:manipulation}
-.tag,.receipt,.rings,.streak,.dial,.shots figcaption,.grid .card b,.priv b{font-variant-numeric:tabular-nums}
-
-.btn{border-radius:.5rem}
-.kicker{display:inline-block;font-weight:600;font-size:.85rem;color:var(--on-kicker);background:var(--due);padding:.35rem .7rem;border-radius:.3rem}
-h1{font-size:clamp(2.4rem,5.6vw,4.2rem);line-height:1.02;letter-spacing:-.04em;margin:1.1rem 0 1.1rem;font-weight:600}
-h2{font-size:clamp(1.8rem,3.6vw,2.6rem);letter-spacing:-.03em;line-height:1.1;margin:0 0 .6rem;font-weight:600}
-.visual{aspect-ratio:4/5}
-.dial{position:absolute;left:0;top:50%;transform:translateY(-50%);width:100%;height:auto}
-.dial .ring{fill:none;stroke:var(--ink);stroke-width:2}
-.dial .tk{stroke:var(--graphite);stroke-width:2}
-.dial .tk.l{stroke:var(--ink);stroke-width:4}
-.dial .dot{fill:var(--due);stroke:var(--ink);stroke-width:2}
-.visual .phone{position:absolute;left:50%;top:50%;width:50%;transform:translate(-50%,-50%);border:2px solid var(--ink);border-radius:1.6rem;padding:.4rem;background:var(--surface)}
-.visual .phone img{border-radius:1.2rem}
-.tag{position:absolute;font:500 .76rem/1 var(--mono);background:var(--surface);color:var(--ink);border:2px solid var(--ink);border-radius:.4rem;padding:.45rem .6rem;white-space:nowrap}
-.t1{top:10%;right:0}.t2{top:50%;left:0}.t3{bottom:10%;right:0}
-.grid{display:block;border-top:2px solid var(--ink)}
-.grid .card{display:grid;grid-template-columns:minmax(0,15rem) 1fr;gap:.5rem 2rem;padding:1.1rem 0;border-bottom:1px solid var(--rule)}
-@media (max-width:700px){.grid .card{grid-template-columns:1fr;gap:.25rem}}
-.grid .card h3{font-size:1.1rem;letter-spacing:-.01em;margin:0}
-.two .card{border:2px solid var(--ink);border-radius:.8rem;padding:1.4rem}
-.shots img{border:2px solid var(--ink);border-radius:1.2rem}
-.shots figcaption{font:500 .78rem/1.4 var(--mono)}
-.priv div{border-top:2px solid var(--ink);padding-top:.9rem}
-.maker img{border-radius:1rem;border:2px solid var(--band-fg)}
-.other.card{border:2px solid var(--ink);border-radius:.8rem;padding:1rem}
-footer{font-family:var(--mono);font-size:.8rem}
-</style>
+  
   <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
@@ -175,147 +64,17 @@ footer{font-family:var(--mono);font-size:.8rem}
     }
   ]
 }</script>
+
+  <style>@font-face{font-family:"Newsreader";src:url("fonts/newsreader-300.woff") format("woff");font-weight:300;font-display:swap}
+@font-face{font-family:"Newsreader";src:url("fonts/newsreader-400.woff") format("woff");font-weight:400;font-display:swap}
+@font-face{font-family:"Newsreader";src:url("fonts/newsreader-500.woff") format("woff");font-weight:500;font-display:swap}
+@font-face{font-family:"Inter";src:url("/assets/fonts/inter-display-500.woff") format("woff");font-weight:400 500;font-display:swap}
+@font-face{font-family:"Inter";src:url("/assets/fonts/inter-display-600.woff") format("woff");font-weight:600;font-display:swap}
+html,body{margin:0}body{background:#f8f7f3}@media(prefers-color-scheme:dark){body{background:#0f110f}}</style>
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
-  <header class="top">
-    <div class="wrap">
-      <a class="brand" href="#main"><span class="icon" aria-hidden="true">D</span>Duedial</a>
-      <nav class="links" aria-label="Sections">
-        <a href="#features">Features</a><a href="#screens">Screens</a><a href="#download">Download</a><a href="#privacy">Privacy</a><a href="#maker">Made by</a>
-      </nav>
-      <a class="btn btn-main btn-small" href="https://github.com/rachitratnammudaliar/Duedial/releases/latest">Download</a>
-    </div>
-  </header>
-
-  <main id="main">
-    <section class="hero" aria-labelledby="h1">
-      <div class="wrap">
-        <div>
-          <span class="kicker">Subscription tracker for Android and iPhone, free</span>
-          <h1 id="h1">Know what renews <em>before</em> you’re charged.</h1>
-          <p class="lead">Netflix on the 15th, Spotify on the 2nd, a free trial ending Friday. Duedial keeps the list, works out every next payment and reminds you in time. Everything stays on your phone.</p>
-          <div class="actions">
-            <a class="btn btn-main" href="https://github.com/rachitratnammudaliar/Duedial/releases/latest">Download for Android</a>
-            <a class="btn btn-line" href="#download">iPhone and iPad</a>
-          </div>
-          <p class="note">Works fully offline. No account, no ads, no tracking. Open source on <a href="https://github.com/rachitratnammudaliar/Duedial">GitHub</a>.</p>
-        </div>
-        <div class="visual"><svg class="dial" viewBox="0 0 400 400" aria-hidden="true" focusable="false"><circle class="ring" cx="200" cy="200" r="190"/><line class="tk l" x1="200.0" y1="32.0" x2="200.0" y2="14.0"/><line class="tk" x1="218.6" y1="23.0" x2="219.4" y2="15.0"/><line class="tk" x1="237.0" y1="25.9" x2="238.7" y2="18.1"/><line class="tk" x1="255.0" y1="30.7" x2="257.5" y2="23.1"/><line class="tk" x1="272.4" y1="37.4" x2="275.7" y2="30.1"/><line class="tk l" x1="284.0" y1="54.5" x2="293.0" y2="38.9"/><line class="tk" x1="304.6" y1="56.0" x2="309.3" y2="49.5"/><line class="tk" x1="319.1" y1="67.7" x2="324.5" y2="61.8"/><line class="tk" x1="332.3" y1="80.9" x2="338.2" y2="75.5"/><line class="tk" x1="344.0" y1="95.4" x2="350.5" y2="90.7"/><line class="tk l" x1="345.5" y1="116.0" x2="361.1" y2="107.0"/><line class="tk" x1="362.6" y1="127.6" x2="369.9" y2="124.3"/><line class="tk" x1="369.3" y1="145.0" x2="376.9" y2="142.5"/><line class="tk" x1="374.1" y1="163.0" x2="381.9" y2="161.3"/><line class="tk" x1="377.0" y1="181.4" x2="385.0" y2="180.6"/><line class="tk l" x1="368.0" y1="200.0" x2="386.0" y2="200.0"/><line class="tk" x1="377.0" y1="218.6" x2="385.0" y2="219.4"/><line class="tk" x1="374.1" y1="237.0" x2="381.9" y2="238.7"/><line class="tk" x1="369.3" y1="255.0" x2="376.9" y2="257.5"/><line class="tk" x1="362.6" y1="272.4" x2="369.9" y2="275.7"/><line class="tk l" x1="345.5" y1="284.0" x2="361.1" y2="293.0"/><line class="tk" x1="344.0" y1="304.6" x2="350.5" y2="309.3"/><line class="tk" x1="332.3" y1="319.1" x2="338.2" y2="324.5"/><line class="tk" x1="319.1" y1="332.3" x2="324.5" y2="338.2"/><line class="tk" x1="304.6" y1="344.0" x2="309.3" y2="350.5"/><line class="tk l" x1="284.0" y1="345.5" x2="293.0" y2="361.1"/><line class="tk" x1="272.4" y1="362.6" x2="275.7" y2="369.9"/><line class="tk" x1="255.0" y1="369.3" x2="257.5" y2="376.9"/><line class="tk" x1="237.0" y1="374.1" x2="238.7" y2="381.9"/><line class="tk" x1="218.6" y1="377.0" x2="219.4" y2="385.0"/><line class="tk l" x1="200.0" y1="368.0" x2="200.0" y2="386.0"/><line class="tk" x1="181.4" y1="377.0" x2="180.6" y2="385.0"/><line class="tk" x1="163.0" y1="374.1" x2="161.3" y2="381.9"/><line class="tk" x1="145.0" y1="369.3" x2="142.5" y2="376.9"/><line class="tk" x1="127.6" y1="362.6" x2="124.3" y2="369.9"/><line class="tk l" x1="116.0" y1="345.5" x2="107.0" y2="361.1"/><line class="tk" x1="95.4" y1="344.0" x2="90.7" y2="350.5"/><line class="tk" x1="80.9" y1="332.3" x2="75.5" y2="338.2"/><line class="tk" x1="67.7" y1="319.1" x2="61.8" y2="324.5"/><line class="tk" x1="56.0" y1="304.6" x2="49.5" y2="309.3"/><line class="tk l" x1="54.5" y1="284.0" x2="38.9" y2="293.0"/><line class="tk" x1="37.4" y1="272.4" x2="30.1" y2="275.7"/><line class="tk" x1="30.7" y1="255.0" x2="23.1" y2="257.5"/><line class="tk" x1="25.9" y1="237.0" x2="18.1" y2="238.7"/><line class="tk" x1="23.0" y1="218.6" x2="15.0" y2="219.4"/><line class="tk l" x1="32.0" y1="200.0" x2="14.0" y2="200.0"/><line class="tk" x1="23.0" y1="181.4" x2="15.0" y2="180.6"/><line class="tk" x1="25.9" y1="163.0" x2="18.1" y2="161.3"/><line class="tk" x1="30.7" y1="145.0" x2="23.1" y2="142.5"/><line class="tk" x1="37.4" y1="127.6" x2="30.1" y2="124.3"/><line class="tk l" x1="54.5" y1="116.0" x2="38.9" y2="107.0"/><line class="tk" x1="56.0" y1="95.4" x2="49.5" y2="90.7"/><line class="tk" x1="67.7" y1="80.9" x2="61.8" y2="75.5"/><line class="tk" x1="80.9" y1="67.7" x2="75.5" y2="61.8"/><line class="tk" x1="95.4" y1="56.0" x2="90.7" y2="49.5"/><line class="tk l" x1="116.0" y1="54.5" x2="107.0" y2="38.9"/><line class="tk" x1="127.6" y1="37.4" x2="124.3" y2="30.1"/><line class="tk" x1="145.0" y1="30.7" x2="142.5" y2="23.1"/><line class="tk" x1="163.0" y1="25.9" x2="161.3" y2="18.1"/><line class="tk" x1="181.4" y1="23.0" x2="180.6" y2="15.0"/><circle class="dot" cx="219.9" cy="389.0" r="9"/><circle class="dot" cx="274.2" cy="25.1" r="9"/><circle class="dot" cx="21.5" cy="135.0" r="9"/></svg><div class="phone"><img src="img/home.webp" width="540" height="1200" alt="Home screen with the monthly bill and upcoming payments" fetchpriority="high"></div><span class="tag t1" aria-hidden="true">netflix · 15th</span><span class="tag t2" aria-hidden="true">spotify · 2nd</span><span class="tag t3" aria-hidden="true">trial ends friday</span></div>
-      </div>
-    </section>
-
-    <section id="features" aria-labelledby="features-h">
-      <div class="wrap">
-        <h2 id="features-h">Everything it does, <em>offline.</em></h2>
-        <p class="sub">Made for everyday use: a few taps, clear numbers, nothing to set up.</p>
-        <div class="grid">
-        <article class="card"><h3>Every next payment</h3><p>Weekly, monthly, yearly or every 10 days. Duedial works out the next and last payment and handles month ends: 31 Jan, 28 Feb, 31 Mar.</p></article>
-        <article class="card"><h3>Reminders in time</h3><p>On the day, or 1, 2, 3 or 7 days before. Free trials remind you of the last day to cancel.</p></article>
-        <article class="card"><h3>Monthly bill</h3><p>Everything you pay as one monthly amount. A ₹1,499 yearly plan adds ₹125 a month. Leave any plan out with one switch.</p></article>
-        <article class="card"><h3>Trials, free and lifetime</h3><p>Free trials, student offers and one-time purchases each counted the right way, never mixed into your bill by mistake.</p></article>
-        <article class="card"><h3>Shared plans</h3><p>Split a family plan between 2 to 6 people and every total uses your share.</p></article>
-        <article class="card"><h3>Card details stay safe</h3><p>Only a card nickname and its last 4 digits. A full card number is never stored.</p></article>
-        <article class="card"><h3>Brand colours</h3><p>Netflix, Spotify, YouTube, Prime, Hotstar, ChatGPT, Jio and about 40 more get their colours automatically, or use any picture.</p></article>
-        <article class="card"><h3>Android ⇄ iPhone</h3><p>Export a backup on one phone and import it on the other. No cloud involved.</p></article>
-        </div>
-      </div>
-    </section>
-
-    <section id="screens" aria-labelledby="screens-h">
-      <div class="wrap">
-        <h2 id="screens-h">See it in action</h2>
-        <p class="sub">Real screenshots, taken automatically from the latest Android build. Scroll sideways for more.</p>
-        <div class="shots" tabindex="0" aria-label="Screenshots">
-        <figure><img src="img/home.webp" width="540" height="1200" loading="lazy" decoding="async" alt="Home screen with the monthly bill and upcoming payments"><figcaption>Home screen with the monthly bill and upcoming payments</figcaption></figure>
-        <figure><img src="img/detail.webp" width="540" height="1200" loading="lazy" decoding="async" alt="A subscription with next and last payment"><figcaption>A subscription with next and last payment</figcaption></figure>
-        <figure><img src="img/edit.webp" width="540" height="1200" loading="lazy" decoding="async" alt="Adding a subscription"><figcaption>Adding a subscription</figcaption></figure>
-        <figure><img src="img/settings.webp" width="540" height="1200" loading="lazy" decoding="async" alt="Settings with backup and privacy"><figcaption>Settings with backup and privacy</figcaption></figure>
-        <figure><img src="img/home-dark.webp" width="540" height="1200" loading="lazy" decoding="async" alt="Home screen in dark mode"><figcaption>Home screen in dark mode</figcaption></figure>
-        </div>
-      </div>
-    </section>
-
-    <section id="download" class="band" aria-labelledby="download-h">
-      <div class="wrap">
-        <h2 id="download-h">Download Duedial</h2>
-        <p class="sub">Free. Get the latest version from GitHub. It isn’t in an app store yet, so your phone asks you to confirm the first time. Updates install over the old version and keep your data.</p>
-        <div class="two">
-          <article class="card">
-            <h3>Android 8.0 and newer</h3>
-            <ol class="steps">
-              <li>Open <a href="https://github.com/rachitratnammudaliar/Duedial/releases/latest"><b>the latest release</b></a> on your phone and tap <b>Duedial-…-Android.apk</b>.</li>
-              <li>Open the file. If asked, allow your browser or Files app to <b>install unknown apps</b>.</li>
-              <li>If Play Protect warns about an unknown developer, tap <b>More details → Install anyway</b>.</li>
-              <li>Samsung Galaxy: if it’s blocked, turn off <b>Auto Blocker</b> in Security and privacy, install, then turn it back on.</li>
-            </ol>
-            <p style="margin-top:1rem"><a class="btn btn-main btn-small" href="https://github.com/rachitratnammudaliar/Duedial/releases/latest">Get the Android app</a></p>
-          </article>
-          <article class="card">
-            <h3>iPhone and iPad, iOS 16 and newer</h3>
-            <ol class="steps">
-              <li>Download <b>Duedial-…-iOS.ipa</b> from <a href="https://github.com/rachitratnammudaliar/Duedial/releases/latest">the latest release</a> on a Windows PC or Mac.</li>
-              <li>Install it with <a href="https://sideloadly.io"><b>Sideloadly</b></a> or <a href="https://altstore.io"><b>AltStore</b></a> and your Apple ID.</li>
-              <li>On the iPhone: <b>Settings → General → VPN &amp; Device Management</b>, trust your Apple ID, and turn on <b>Developer Mode</b>.</li>
-              <li>With a free Apple ID, refresh it every 7 days (AltStore does it for you).</li>
-            </ol>
-            <p style="margin-top:1rem"><a class="btn btn-line btn-small" href="https://github.com/rachitratnammudaliar/Duedial/releases/latest">Get the iPhone file</a></p>
-          </article>
-        </div>
-        <p class="note">Switching phones? Android and iPhone read the same backup file: <b>Settings → Export</b> on one, <b>Import</b> on the other.</p>
-      </div>
-    </section>
-
-    <section id="privacy" aria-labelledby="privacy-h">
-      <div class="wrap">
-        <h2 id="privacy-h">Your data <em>never leaves</em> your phone</h2>
-        <p class="sub">No servers to trust, because there aren’t any. <a href="https://github.com/rachitratnammudaliar/Duedial/blob/main/PRIVACY.md">Read the privacy policy</a>.</p>
-        <div class="priv">
-        <div><h3>No internet</h3><p>The app has no internet permission. The Android build fails if it ever asks for one.</p></div>
-        <div><h3>Only on your phone</h3><p>A private database on Android, the app&#x27;s private storage on iPhone.</p></div>
-        <div><h3>No cloud copies</h3><p>Android cloud backup is switched off, so nothing is copied to Google Drive.</p></div>
-        <div><h3>No account, ads or tracking</h3><p>Open it and start. Nothing to sign up for.</p></div>
-        </div>
-        <p class="note">Built with Kotlin, Jetpack Compose, Room and WorkManager on Android; Swift and SwiftUI on iPhone, with the same logic and the same tests on both. Every change is tested automatically on GitHub before a release.</p>
-      </div>
-    </section>
-
-    <section id="maker" class="band" aria-labelledby="maker-h">
-      <div class="wrap">
-        <div class="maker">
-          <img src="/assets/img/rachit-ratnam-mudaliar.webp" width="180" height="180" alt="Rachit Ratnam Mudaliar" loading="lazy">
-          <div>
-            <h2 id="maker-h">Made by Rachit Ratnam Mudaliar</h2>
-            <p>I’m a Software Systems student at Kauno Kolegija in Kaunas, Lithuania, and a developer who builds and publishes his own apps. I grew up in Birsinghpur Pali, Madhya Pradesh, India, spent two years at a military school in Dehradun, and have been curious about how computers work since I was four.</p>
-            <p>I build apps I use myself: offline, private and free. Duedial is one of them; all of my published apps and their code are on my GitHub.</p>
-            <p>You might also have seen me in <a href="https://www.instagram.com/p/DeyyslujT05/?img_index=5" rel="noopener">Kauno Kolegija’s library campaign</a> on the college’s Instagram.</p>
-            <p><b>Coming next:</b> Cohort Hub, my university academic project at Kauno Kolegija. It brings Moodle, the class calendar, the student portal and Gmail together in one web app, launching December 2026.</p>
-            <div class="actions">
-              <a class="btn btn-main btn-small" href="https://rachitratnammudaliar.github.io/">About me</a>
-              <a class="btn btn-line btn-small" href="https://github.com/rachitratnammudaliar?tab=repositories">All my repositories</a>
-              <a class="btn btn-line btn-small" href="https://www.linkedin.com/in/rachitratnammudaliar">LinkedIn</a>
-              <a class="btn btn-line btn-small" href="https://rachitratnammudaliar.blogspot.com/">Blog</a>
-              <a class="btn btn-line btn-small" href="mailto:rachit.work@protonmail.com">Email</a>
-            </div>
-            <a class="other card" href="https://rachitratnammudaliar.github.io/Kitchtally/">
-              <span class="icon b-kitch" aria-hidden="true">K</span>
-              <span><b>Also by Rachit: Kitchtally</b><br><span class="osub">Pantry and grocery tracker for Android and iPhone</span></span>
-            </a>
-            <a class="other card" href="https://rachitratnammudaliar.github.io/Target-Habit-Goal-Tracker/">
-              <span class="icon b-target" aria-hidden="true">T</span>
-              <span><b>Also by Rachit: Target</b><br><span class="osub">Habit and goal tracker for Android and iPhone</span></span>
-            </a>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="wrap">
-      <span>© 2026 <a href="https://rachitratnammudaliar.github.io/">Rachit Ratnam Mudaliar</a> | MIT licence</span>
-      <span><a href="https://github.com/rachitratnammudaliar/Duedial">Source code</a> | <a href="https://github.com/rachitratnammudaliar/Duedial/blob/main/CHANGELOG.md">What’s new</a> | <a href="https://github.com/rachitratnammudaliar/Duedial/blob/main/PRIVACY.md">Privacy</a></span>
-    </div>
-  </footer>
+  <div id="root"></div>
+  <noscript><p style="font:16px system-ui;padding:2rem;max-width:40rem">This page needs JavaScript. Download the app from <a href="https://github.com/rachitratnammudaliar/Duedial/releases/latest">the latest release on GitHub</a>.</p></noscript>
+  <script src="app.js" defer></script>
 </body>
 </html>
